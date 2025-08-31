@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h1>Javascript promises</h1>
+        <p id="result"></p>
+        <script>
+            function sum(a,b){
+                var sum = a + b;
+                mydisplayer(sum);
+
+            function mydisplayer(value){
+                document.getElementById("result").innerHTML = value;
+            }    
+            }
+            let myPromise = new Promise(function(myResolve,myReject){
+                let x = 0;
+                if (x===0){
+                    myResolve("OK");
+                }else{
+                    myReject("ERROR");
+                }
+            });
+            myPromise. then(
+                function(value) {sum(5,5);},
+                function(error) {sum(error)}
+        )
+        </script>
+    </body>
+</html>
